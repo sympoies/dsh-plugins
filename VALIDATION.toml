@@ -5,7 +5,7 @@
 
 [[validation]]
 context = "project-dev"
-product = ["codex", "claude", "hermes", "dsh"]
+product = ["codex", "claude", "dsh"]
 commands = ["npm run check"]
 description = "Run the complete routine repository gate once for the stable candidate."
 
